@@ -18,3 +18,7 @@ Je m'intéresse à la transformation digitale des secteurs industriels, en parti
 - **Data** : SQL, Python (pandas, scikit-learn, TensorFlow), visualisation, Tableau
 - **Développement** : React, Next.js, Flask, PostgreSQL / SQLite
 - **Gestion de projet** : recueil du besoin terrain, déploiement auprès des équipes, documentation
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ayoub-mestari/)
