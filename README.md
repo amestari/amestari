@@ -11,6 +11,7 @@ Je m'intéresse à la transformation digitale des secteurs industriels, en parti
 | [Permis de construire de San Francisco](https://github.com/amestari/portfolio/tree/main/sf-permis-construire) | Analyse BI de 1,1 million de permis : coûts, délais, acteurs du BTP | SQL (PostgreSQL), tableau de bord |
 | [Classification des déchets](https://github.com/amestari/portfolio/tree/main/dechets-classification) | Vision par ordinateur, 85 % de bonnes réponses sur 6 matières | Python, TensorFlow, transfert learning |
 | [Dynamique démographique mondiale 2025](https://github.com/amestari/portfolio/tree/main/demographie-mondiale) | Tableaux de bord sur 233 pays, audités et corrigés ([en ligne](https://public.tableau.com/views/population_mondiale_2025-2/Tableaudebord4)) | Tableau, Python |
+| [Bien-être numérique](https://github.com/amestari/portfolio/tree/main/bien-etre-numerique) | Audit statistique : des conclusions de tableau de bord qui ne tenaient pas | Tableau, Python |
 | [EnerTrack](https://github.com/amestari/enertrack) | Suivi de la consommation d'énergie de plusieurs sites, résumé mensuel par IA | Next.js, Supabase, PostgreSQL |
 | Application de contrôle qualité chantier (code privé) | Rapports de contrôle numériques et génération de PDF, utilisée en entreprise | React, Flask, ReportLab |
 
